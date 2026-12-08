@@ -72,7 +72,7 @@ export const config: Config = {
   language: 'en', // More languages in https://openweathermap.org/current#multi
 
   trackLocation: false, // Request location from the browser. If false, or location is denied, use the coordinates below.
-  defaultLatitude: '42,747',
+  defaultLatitude: '42.747',
   defaultLongitude: '-71.485',
 
   // Automatic theme switching:
