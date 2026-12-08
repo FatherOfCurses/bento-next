@@ -33,5 +33,13 @@
     "prettier-plugin-tailwindcss": "^0.2.7",
     "tailwindcss": "^3.0.23",
     "vite": "^4.2.1"
+  },
+  "allowScripts": {
+    "@fortawesome/fontawesome-common-types@6.4.0": true,
+    "@fortawesome/fontawesome-svg-core@6.4.0": true,
+    "@fortawesome/free-brands-svg-icons@6.4.0": true,
+    "@fortawesome/free-solid-svg-icons@6.4.0": true,
+    "vue-demi@0.14.0": true,
+    "esbuild@0.17.16": true
   }
 }

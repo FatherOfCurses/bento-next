@@ -46,11 +46,11 @@ export interface Config {
   darkModeOnTime: string;
   lightModeOnTime: string;
 
-  // Two button arrays, with 6 buttons in each.
-  buttons: [[Button, Button, Button, Button, Button, Button], [Button, Button, Button, Button, Button, Button]];
+  // One or two button arrays, with 6 buttons in each. The 'buttons' layout uses both.
+  buttons: [[Button, Button, Button, Button, Button, Button], [Button, Button, Button, Button, Button, Button]?];
   // List groups. 'editorial' can show all three of the first group; 'bento' uses the
   // first two of group 0, and 'lists' uses both groups (two lists each).
-  lists: [[List, List, List?], [List, List]];
+  lists: [[List, List?, List?], [List, List]?];
   componentsEnabled: EnabledComponents;
 }
 

@@ -11,7 +11,7 @@ import { Config } from './src/types/config';
 // Use an editor with Typescript support to get autocomplete and validity checking!
 export const config: Config = {
   // General
-  name: 'John',
+  name: 'Colin',
   openInNewTab: true,
   title: 'Bento',
   launchAnimation: true, // animate a button tile opening (only when openInNewTab is true)
@@ -29,7 +29,7 @@ export const config: Config = {
   },
 
   // Theme
-  theme: 'bento',
+  theme: 'catppuccin-macchiato', // default theme, must be in the themes array below.',
 
   // Place a background image in ./src/assets/images/ and provide the file name.
   // If running in docker, ensure that you have a bind mount for `./src/assets/images:/src/src/assets/images`
@@ -52,7 +52,7 @@ export const config: Config = {
 
   // Search Bar
   searchBar: true,
-  searchEngine: 'google', // google, ddg
+  searchEngine: 'ddg', // google, ddg
   barPlaceholder: '', // if blank, use search engine name. Set to ' ' for no placeholder.
   autoFocusBar: true,
 
@@ -71,9 +71,9 @@ export const config: Config = {
   weatherUnit: 'C', // 'F', 'C'
   language: 'en', // More languages in https://openweathermap.org/current#multi
 
-  trackLocation: true, // Request location from the browser. If false, or location is denied, use the coordinates below.
-  defaultLatitude: '37.775',
-  defaultLongitude: '-122.419',
+  trackLocation: false, // Request location from the browser. If false, or location is denied, use the coordinates below.
+  defaultLatitude: '42,747',
+  defaultLongitude: '-71.485',
 
   // Automatic theme switching:
   // "system" - Switches based on OS color preference
@@ -104,19 +104,19 @@ export const config: Config = {
     // If you're using the 'bento' layout, this is the only group that will be used.
     [
       {
-        name: 'Github', // set the name of the card
-        icon: 'fab-github', // provide a FontAwesome icon name. Regular icons (fa-) don't require a prefix, while FA-Brands icons must be prefixed with "fab-"
-        url: 'https://github.com/', // provide a link to the page.
+        name: 'LinkedIn', // set the name of the card
+        icon: 'fab-linkedin', // provide a FontAwesome icon name. Regular icons (fa-) don't require a prefix, while FA-Brands icons must be prefixed with "fab-"
+        url: 'https://linkedin.com/', // provide a link to the page.
       },
       {
         name: 'Mail',
         icon: 'envelope',
-        url: 'https://mail.protonmail.com/',
+        url: 'https://app.fastmail.com/',
       },
       {
-        name: 'Todoist',
-        icon: 'list-ol',
-        url: 'https://todoist.com',
+        name: 'Google Drive',
+        icon: 'fab-google-drive',
+        url: 'https://drive.google.com',
       },
       {
         name: 'Calendar',
@@ -124,9 +124,9 @@ export const config: Config = {
         url: 'https://calendar.google.com/calendar/r',
       },
       {
-        name: 'Reddit',
-        icon: 'fab-reddit',
-        url: 'https://reddit.com',
+        name: '289 Lake',
+        icon: 'network-wired',
+        url: 'https://homepage.289lake.com/',
       },
       {
         name: 'Odysee',
@@ -136,7 +136,7 @@ export const config: Config = {
     ],
     // Second buttons group
     // You muse use the 'buttons' layout to use this group.
-    [
+    /* [
       {
         name: 'Music',
         icon: 'fab-spotify',
@@ -167,8 +167,8 @@ export const config: Config = {
         icon: 'fab-figma',
         url: 'https://figma.com/',
       },
-    ],
-  ],
+    ],*/
+  ], 
 
   // Lists
   lists: [
@@ -179,24 +179,25 @@ export const config: Config = {
         icon: 'music', // Icon for the list to use. The same as the buttons.
         links: [
           {
-            name: 'Inspirational', // Display text for the link
-            url: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ', // URL to the page
+            name: 'Samurai Guitarist Course', // Display text for the link
+            url: 'https://samuraiguitartheory.com/courses/enrolled/3042608', // URL to the page
           },
           {
-            name: 'Classic',
-            url: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ',
+            name: 'MuseScore',
+            url: 'https://musescore.com',
           },
           {
-            name: 'Oldies',
-            url: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ',
+            name: 'Granite Statesmen',
+            url: 'https://www.granitestatesmen.org/dbpage.php?pg=membersonly',
           },
           {
-            name: 'Rock',
-            url: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ',
+            name: 'Barbershop Harmony Society',
+            url: 'https://www.barbershop.org/music',
           },
         ],
       },
-      {
+    ]
+     /*  {
         icon: 'coffee',
         links: [
           {
@@ -238,10 +239,10 @@ export const config: Config = {
           },
         ],
       },
-    ],
+    ], */
     // Second list group
     // You muse use the 'lists' layout to use this group.
-    [
+    /* [
       {
         icon: 'house-user',
         links: [
@@ -284,6 +285,6 @@ export const config: Config = {
           },
         ],
       },
-    ],
+    ], */
   ],
 };
